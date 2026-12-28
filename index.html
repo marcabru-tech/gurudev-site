@@ -75,6 +75,13 @@
         th {
             color: #00ffff;
         }
+        pre {
+            background-color: #0f0f0f;
+            border: 1px solid #333;
+            border-radius: 6px;
+            padding: 14px;
+            overflow-x: auto;
+        }
         .nota {
             color: #aaa;
             font-size: 0.95rem;
@@ -111,6 +118,12 @@
         </div>
 
         <div class="card">
+            <h2>Versão atual</h2>
+            <p><strong>1.2.0rc1</strong> (dezembro de 2026), candidata a lançamento: completa para esta versão e em teste.</p>
+            <p>Traz programas em vários arquivos, herança e interfaces, leitura e gravação de arquivos, a GuruMatrix em módulo próprio e a primeira versão do compilador e da máquina virtual (GVM v0.1). Detalhes na <a href="https://github.com/Hubstry-DeepTech/gurudev-core/blob/main/CHANGELOG.md" target="_blank" rel="noopener">lista de mudanças</a>.</p>
+        </div>
+
+        <div class="card">
             <h2>Para quem</h2>
             <div class="tabela">
                 <table>
@@ -129,7 +142,7 @@
             <div class="tabela">
                 <table>
                     <tr><th>Camada</th><th>TRL</th><th>Evidência</th></tr>
-                    <tr><td data-rotulo="Camada">Núcleo da linguagem: lexer, parser, interpretador, classes e contrato de tipos</td><td data-rotulo="TRL">4</td><td data-rotulo="Evidência">Validado em laboratório; testes automatizados em Python 3.10, 3.11 e 3.12</td></tr>
+                    <tr><td data-rotulo="Camada">Núcleo da linguagem: lexer, parser, interpretador, classes e contrato de tipos</td><td data-rotulo="TRL">4</td><td data-rotulo="Evidência">Validado em laboratório; testes automatizados em Python 3.10 a 3.13, em Linux, macOS e Windows</td></tr>
                     <tr><td data-rotulo="Camada">Tese semântica: entidade, relação, regra e validador</td><td data-rotulo="TRL">3</td><td data-rotulo="Evidência">Arquitetura definida; validador em desenvolvimento</td></tr>
                     <tr><td data-rotulo="Camada">Arquitetura semiótica: signo, contexto e operadores entre representações</td><td data-rotulo="TRL">2</td><td data-rotulo="Evidência">Conceito formulado</td></tr>
                 </table>
@@ -141,11 +154,16 @@
             <h3>Funciona hoje</h3>
             <ul>
                 <li>Linguagem própria com lexer, parser e interpretador, executável por linha de comando.</li>
-                <li>Classes com instanciação, estado, construtor e contrato de tipos dos atributos.</li>
-                <li>Casos gramaticais com efeito na execução, como imutabilidade e isolamento de escopo.</li>
+                <li>Conferência de sintaxe e de importações sem executar o programa (<code>gurudev check</code>).</li>
+                <li>Programas em vários arquivos, com nomes isolados por módulo.</li>
+                <li>Classes com construtor, contrato de tipos dos atributos, herança e interfaces.</li>
+                <li>Funções como valor, listas, objetos, constantes, JSON e arquivos de texto.</li>
+                <li>Casos gramaticais com efeito na execução, como o isolamento de escopo.</li>
                 <li>Blocos ontológicos com metadados semânticos e tratamento de erro por compensação.</li>
-                <li>Execução de trechos em Python dentro de blocos GuruDev.</li>
-                <li>Claves semânticas dos campos do conhecimento (arte, ciência, filosofia e geral).</li>
+                <li>GuruMatrix: classificação do código em cinco eixos (relação, categoria, nível, tempo e linguagem), com consulta em tabela ou JSON. Classifica e não altera o resultado do programa.</li>
+                <li>Compilador e máquina virtual (GVM v0.1) para um subconjunto da linguagem; classes, importação e compensação ainda rodam só no interpretador.</li>
+                <li>Execução de trechos em Python dentro de blocos GuruDev, desligada por padrão e liberada por opção explícita.</li>
+                <li>Claves semânticas dos campos do conhecimento (arte, ciência, filosofia e tradição espiritual).</li>
             </ul>
             <h3>No roteiro</h3>
             <ul>
@@ -171,7 +189,7 @@
                 <li>Semiótica de Charles Sanders Peirce.</li>
                 <li>10 Categorias Ontológicas de Aristóteles.</li>
                 <li>8 Casos Gramaticais Indo-Europeus.</li>
-                <li>Níveis de interpretação hermenêutica, filosófica e religiosa (13 registrados no interpretador).</li>
+                <li>Níveis de interpretação hermenêutica, filosófica e religiosa (sete na GuruMatrix e seis aceitos como anotação).</li>
                 <li>Teoria dos sistemas complexos e do caos.</li>
             </ul>
         </div>
@@ -179,7 +197,17 @@
         <div class="card">
             <h2>Código e documentação</h2>
             <p>Repositório: <a href="https://github.com/Hubstry-DeepTech/gurudev-core" target="_blank" rel="noopener">github.com/Hubstry-DeepTech/gurudev-core</a></p>
-            <p>Início rápido, estágio e próximos marcos estão no README do repositório.</p>
+            <p>Para experimentar, com Python 3.10 ou superior:</p>
+<pre><code>git clone https://github.com/Hubstry-DeepTech/gurudev-core.git
+cd gurudev-core
+python -m pip install -e .
+gurudev run examples/fluxo.guru</code></pre>
+            <ul>
+                <li><a href="https://github.com/Hubstry-DeepTech/gurudev-core/blob/main/docs/GUIA_INICIO.md" target="_blank" rel="noopener">Guia de início</a></li>
+                <li><a href="https://github.com/Hubstry-DeepTech/gurudev-core/blob/main/docs/REFERENCIA_LINGUAGEM.md" target="_blank" rel="noopener">Referência da linguagem</a></li>
+                <li><a href="https://github.com/Hubstry-DeepTech/gurudev-core/blob/main/docs/RASTREABILIDADE.md" target="_blank" rel="noopener">Rastreabilidade</a>: o que está implementado, parcial ou só documentado</li>
+            </ul>
+            <p><strong>Licença:</strong> Business Source License 1.1. Uso não comercial livre (pesquisa, educação e projetos pessoais); uso comercial mediante autorização.</p>
         </div>
 
         <div class="card">
