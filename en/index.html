@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GuruDev | Semantic representation and verification for AI</title>
+    <meta name="description" content="GuruDev is a language for representing rules, entities and signs, and for verifying, with traceable evidence, whether the outputs of AI systems comply with them.">
+    <link rel="alternate" hreflang="pt-br" href="https://hubstry.dev/gurudev-site/">
+    <link rel="alternate" hreflang="en" href="https://hubstry.dev/gurudev-site/en/">
+    <style>
+        body {
+            background-color: #0f0f0f;
+            color: #f5f5f5;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background: linear-gradient(90deg, #00ffff, #0077ff);
+            text-align: center;
+            padding: 50px 20px;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 3rem;
+            color: white;
+        }
+        header p {
+            margin: 10px 0 0;
+            font-size: 1.2rem;
+        }
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 40px 20px;
+        }
+        h2 {
+            color: #00ffff;
+            border-bottom: 2px solid #00ffff;
+            padding-bottom: 5px;
+        }
+        h3 {
+            color: #f5f5f5;
+            margin-bottom: 5px;
+        }
+        .card {
+            background-color: #1a1a1a;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 0 10px rgba(0, 255, 255, 0.2);
+        }
+        ul {
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 4px;
+        }
+        a {
+            color: #00ffff;
+            text-decoration: none;
+            overflow-wrap: anywhere;
+        }
+        .tabela {
+            overflow-x: auto;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        th, td {
+            text-align: left;
+            padding: 8px 10px;
+            border-bottom: 1px solid #333;
+            vertical-align: top;
+        }
+        th {
+            color: #00ffff;
+        }
+        pre {
+            background-color: #0f0f0f;
+            border: 1px solid #333;
+            border-radius: 6px;
+            padding: 14px;
+            overflow-x: auto;
+        }
+        .idioma {
+            text-align: right;
+            max-width: 1000px;
+            margin: auto;
+            padding: 12px 20px 0;
+        }
+        .nota {
+            color: #aaa;
+            font-size: 0.95rem;
+        }
+        footer {
+            background-color: #111;
+            text-align: center;
+            padding: 15px;
+            color: #aaa;
+            font-size: 0.9rem;
+        }
+        @media (max-width: 600px) {
+            header h1 { font-size: 2.2rem; }
+            .container { padding: 24px 16px; }
+            table, tbody, tr, td { display: block; width: 100%; box-sizing: border-box; }
+            tr:first-child { display: none; }
+            tr { border-bottom: 1px solid #333; padding: 8px 0; }
+            td { border-bottom: none; padding: 3px 0; }
+            td::before { content: attr(data-rotulo); display: block; color: #00ffff; font-size: 0.85rem; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>GuruDev</h1>
+        <p>Semantic representation and verification for AI systems</p>
+    </header>
+    <nav class="idioma"><a href="../" lang="pt-br" hreflang="pt-br">Português</a></nav>
+
+    <div class="container">
+        <div class="card">
+            <h2>What is GuruDev?</h2>
+            <p><strong>GuruDev is a language for representing rules, entities and signs, and for verifying, with traceable evidence, whether the outputs of AI systems comply with them.</strong></p>
+            <p>The language core works today; the semantic validator is the next milestone. In regulated contexts, a model's answer is not enough: it must be possible to state which rule was applied, to which facts, and with what result. GuruDev is being developed to produce that record deterministically, with AI acting as an observer of the verdict rather than its authority.</p>
+        </div>
+
+        <div class="card">
+            <h2>Current version</h2>
+            <p><strong>1.2.0rc1</strong> (December 2026), a release candidate: complete for this version and under test.</p>
+            <p>It brings multi-file programs, inheritance and interfaces, file reading and writing, GuruMatrix as a separate module, and the first version of the compiler and virtual machine (GVM v0.1). Details in the <a href="https://github.com/Hubstry-DeepTech/gurudev-core/blob/main/CHANGELOG.md" target="_blank" rel="noopener">changelog</a> (in Portuguese).</p>
+        </div>
+
+        <div class="card">
+            <h2>Who it is for</h2>
+            <div class="tabela">
+                <table>
+                    <tr><th>Audience</th><th>What they get</th><th>How to engage</th></tr>
+                    <tr><td data-rotulo="Audience">Investors</td><td data-rotulo="What they get">An infrastructure thesis for semantic verification of AI, with maturity stated per layer and verifiable milestones</td><td data-rotulo="How to engage">Pre-seed investment conversation</td></tr>
+                    <tr><td data-rotulo="Audience">Executives (C-level)</td><td data-rotulo="What they get">Auditability of AI answers against business rules and applicable regulation</td><td data-rotulo="How to engage">Pilot or deployment in a bounded domain</td></tr>
+                    <tr><td data-rotulo="Audience">Startup founders</td><td data-rotulo="What they get">A semantic representation and validation layer for AI-based products</td><td data-rotulo="How to engage">Development partnership or integration</td></tr>
+                    <tr><td data-rotulo="Audience">Government decision-makers</td><td data-rotulo="What they get">Verifiability and traceability of AI systems used in public policy and services</td><td data-rotulo="How to engage">Applied research or institutional pilot</td></tr>
+                </table>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Maturity</h2>
+            <p>Measured in TRL (Technology Readiness Level, a 1&ndash;9 scale) <strong>per layer; it is not a single product TRL.</strong></p>
+            <div class="tabela">
+                <table>
+                    <tr><th>Layer</th><th>TRL</th><th>Evidence</th></tr>
+                    <tr><td data-rotulo="Layer">Language core: lexer, parser, interpreter, classes and type contract</td><td data-rotulo="TRL">4</td><td data-rotulo="Evidence">Validated in a laboratory setting; automated tests on Linux (Python 3.10 to 3.13), macOS (3.12) and Windows (3.10 and 3.12)</td></tr>
+                    <tr><td data-rotulo="Layer">Semantic thesis: entity, relation, rule and validator</td><td data-rotulo="TRL">3</td><td data-rotulo="Evidence">Architecture defined; validator under development</td></tr>
+                    <tr><td data-rotulo="Layer">Semiotic architecture: sign, context and operators between representations</td><td data-rotulo="TRL">2</td><td data-rotulo="Evidence">Concept formulated</td></tr>
+                </table>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Architecture</h2>
+            <h3>Works today</h3>
+            <ul>
+                <li>An original language with its own lexer, parser and interpreter, run from the command line.</li>
+                <li>Syntax and import checking without running the program (<code>gurudev check</code>).</li>
+                <li>Multi-file programs, with names isolated per module.</li>
+                <li>Classes with constructors, attribute type contracts, inheritance and interfaces.</li>
+                <li>Functions as values, lists, objects, constants, JSON and text files.</li>
+                <li>Grammatical cases that affect execution, such as scope isolation.</li>
+                <li>Ontological blocks with semantic metadata and error handling through compensation.</li>
+                <li>GuruMatrix: classification of code along five axes (relation, category, level, time and language), queried as a table or JSON. It classifies code and does not change program results.</li>
+                <li>Compiler and virtual machine (GVM v0.1) for a subset of the language; classes, imports and compensation still run only in the interpreter.</li>
+                <li>Python snippets inside GuruDev blocks, off by default and enabled by an explicit option.</li>
+                <li>Semantic clefs for the fields of knowledge (art, science, philosophy and spiritual tradition).</li>
+            </ul>
+            <h3>On the roadmap</h3>
+            <ul>
+                <li>Rules declared in the language, with checks for purity, arity and types.</li>
+                <li>Deterministic validator with a status (valid, violation or indeterminate) and evidence.</li>
+                <li>Execution of languages other than Python inside blocks.</li>
+                <li>Representation of signs in different modalities (text, image, audio, table, formula).</li>
+                <li>Truly parallel execution of blocks marked as parallel.</li>
+            </ul>
+            <h3>Identity traits</h3>
+            <ul>
+                <li>Spanish-inspired syntax: <code>¡código!</code> for native code, <code>¿linguagem?</code> for code in another language.</li>
+                <li>Loops conceived as musical ritornellos, as a design inspiration for the language.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>Epistemological basis</h2>
+            <p class="nota">Theoretical grounding that guides the design of the language; it does not, in itself, describe implemented computational mechanisms.</p>
+            <ul>
+                <li>Sprachlehre &ndash; Three-dimensional morpheme (author: Guilherme Gonçalves Machado).</li>
+                <li>Interdisciplinary Euclidean Geometry: point, line, surface.</li>
+                <li>Semiotics of Charles Sanders Peirce.</li>
+                <li>Aristotle's 10 Ontological Categories.</li>
+                <li>8 Indo-European Grammatical Cases.</li>
+                <li>Levels of hermeneutic, philosophical and religious interpretation (seven in GuruMatrix and six accepted as annotations).</li>
+                <li>Complex systems and chaos theory.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>Code and documentation</h2>
+            <p>Repository: <a href="https://github.com/Hubstry-DeepTech/gurudev-core" target="_blank" rel="noopener">github.com/Hubstry-DeepTech/gurudev-core</a></p>
+            <p>To try it, with Python 3.10 or later:</p>
+            <pre><code>git clone https://github.com/Hubstry-DeepTech/gurudev-core.git
+cd gurudev-core
+python -m pip install -e .
+gurudev run examples/fluxo.guru</code></pre>
+            <ul>
+                <li><a href="https://github.com/Hubstry-DeepTech/gurudev-core/blob/main/README_EN.md" target="_blank" rel="noopener">README in English</a></li>
+                <li><a href="https://github.com/Hubstry-DeepTech/gurudev-core/blob/main/docs/GUIA_INICIO.md" target="_blank" rel="noopener">Getting-started guide</a> (in Portuguese)</li>
+                <li><a href="https://github.com/Hubstry-DeepTech/gurudev-core/blob/main/docs/REFERENCIA_LINGUAGEM.md" target="_blank" rel="noopener">Language reference</a> (in Portuguese)</li>
+                <li><a href="https://github.com/Hubstry-DeepTech/gurudev-core/blob/main/docs/RASTREABILIDADE.md" target="_blank" rel="noopener">Traceability table</a> (in Portuguese): what is implemented, partial or only documented</li>
+            </ul>
+            <p><strong>License:</strong> use permitted for academic research, education, personal projects and non-commercial evaluation, under the terms of the <a href="https://github.com/Hubstry-DeepTech/gurudev-core/blob/main/LICENSE" target="_blank" rel="noopener">repository license</a>. Commercial use requires a written agreement with the licensor.</p>
+        </div>
+
+        <div class="card">
+            <h2>Contact</h2>
+            <p><strong>Guilherme Gonçalves Machado</strong> | Founder &amp; CEO, Hubstry Deep Tech</p>
+            <p>Email: <a href="mailto:guilhermemachado.ceo@hubstry.dev">guilhermemachado.ceo@hubstry.dev</a></p>
+            <p>LinkedIn: <a href="https://www.linkedin.com/in/guilhermegoncalvesmachado/" target="_blank" rel="noopener">linkedin.com/in/guilhermegoncalvesmachado</a></p>
+            <p>Substack: <a href="https://substack.com/@guilhermegoncalvesmachado" target="_blank" rel="noopener">substack.com/@guilhermegoncalvesmachado</a></p>
+            <p class="nota">Hubstry Deep Tech is a pre-seed startup based in Rio de Janeiro, Brazil.</p>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2024-2026 GuruDev | Guilherme Gonçalves Machado · Hubstry Deep Tech. All rights reserved.
+    </footer>
+</body>
+</html>
