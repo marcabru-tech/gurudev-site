@@ -5,7 +5,7 @@ Página pública da **GuruDev**, linguagem para representar regras, entidades e 
 - **Página no ar:** https://hubstry.dev/gurudev-site/
 - **Em inglês:** https://hubstry.dev/gurudev-site/en/
 - **Código da linguagem:** https://github.com/Hubstry-DeepTech/gurudev-core
-- **Versão atual da linguagem:** 1.2.0rc1 (dezembro de 2026), candidata a lançamento
+- **Versão atual da linguagem:** 1.2.0 (janeiro de 2027), versão final
 - **Product Hunt:** https://www.producthunt.com/products/gurudev
 - **Hubstry Deep Tech:** https://www.hubstry.dev
 
